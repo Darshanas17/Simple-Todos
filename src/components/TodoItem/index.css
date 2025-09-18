@@ -1,0 +1,13 @@
+.each-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.button {
+  margin-left: 20px;
+  color: #ff0b37;
+  background-color: #ffffff;
+  border: 1px solid #ff0b37;
+  border-radius: 5px;
+  padding: 10px 20px;
+}
