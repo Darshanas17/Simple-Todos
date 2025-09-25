@@ -4,8 +4,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  width: 700px;
-
+  min-width: 900px;
   background-color: #ffffff;
   padding: 20px;
   border-radius: 10px;
@@ -15,7 +14,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  min-height: 100vh;
 
   background-color: #ffc2a0;
 }
@@ -26,4 +25,35 @@ ul {
 }
 h1 {
   color: #ff8542;
+}
+.input-text {
+  border: 1px solid #00a300;
+  outline: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  width: 65%;
+}
+.button {
+  margin-left: 20px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  padding: 10px 20px;
+}
+.add-button {
+  margin-left: 10px;
+  color: #00a300;
+  border: 1px solid #00a300;
+}
+.input-cont {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.input-number {
+  border: 1px solid #00a300;
+  outline: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  width: 10%;
 }

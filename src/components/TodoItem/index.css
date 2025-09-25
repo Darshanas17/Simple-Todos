@@ -1,4 +1,5 @@
 .each-list {
+  width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -10,4 +11,14 @@
   border: 1px solid #ff0b37;
   border-radius: 5px;
   padding: 10px 20px;
+}
+.each-task {
+  width: 100%;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.title {
+  display: flex;
 }
